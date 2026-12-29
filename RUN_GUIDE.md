@@ -246,7 +246,7 @@ cd GAZBUSTERS
 Проверьте структуру:
 
 ```text
-REPOSITORY/
+GAZBUSTERS/
 ├── README.md
 ├── requirements.txt
 ├── preprocessing/
