@@ -165,7 +165,7 @@ ML-ноутбук ожидает файл с именем `8. anomalies_matched_
 Перейдите в папку ML:
 
 ```python
-%cd /content/GAZBUSTERS/ml
+%cd /content/GAZBUSTERS/model
 ```
 
 Проверьте наличие файла:
@@ -201,7 +201,7 @@ DATA_PATH = Path("anomalies_matched_long.xlsx")
 model/GAZBUSTERS_pipeline_model.ipynb
 ```
 
-Убедитесь, что ML-ноутбук работает из папки `ml`, а входной файл доступен по `DATA_PATH`.
+Убедитесь, что ML-ноутбук работает из папки `model`, а входной файл доступен по `DATA_PATH`.
 
 Выполните все ячейки последовательно. В ноутбуке выполняются обучение и сравнение моделей, подбор гиперпараметров Optuna, оценка регрессионных и классификационных задач и построение графиков.
 
@@ -238,7 +238,7 @@ py --version
 
 ```bash
 git clone https://github.com/igorkobelev/GAZBUSTERS.git
-cd REPOSITORY
+cd GAZBUSTERS
 ```
 
 Если Git не установлен, можно скачать репозиторий через GitHub: **Code → Download ZIP**. Распакуйте архив и откройте терминал в полученной папке.
@@ -250,7 +250,7 @@ REPOSITORY/
 ├── README.md
 ├── requirements.txt
 ├── preprocessing/
-└── ml/
+└── model/
 ```
 
 ## Шаг 3. Создать виртуальное окружение
@@ -371,14 +371,14 @@ anomalies_matched_wide.csv
 
 ```powershell
 Copy-Item "preprocessing\anomalies_matched_long.xlsx" `
-          "ml\8. anomalies_matched_long.xlsx"
+          "model\8. anomalies_matched_long.xlsx"
 ```
 
 **macOS / Linux:**
 
 ```bash
 cp preprocessing/anomalies_matched_long.xlsx \
-   "ml/8. anomalies_matched_long.xlsx"
+   "model/8. anomalies_matched_long.xlsx"
 ```
 
 Можно не переименовывать файл, а изменить `DATA_PATH` в первой ячейке ML-ноутбука:
