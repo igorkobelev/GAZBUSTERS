@@ -1,0 +1,23 @@
+# Core data processing
+numpy
+pandas
+openpyxl
+xlrd
+
+# Jupyter notebooks
+jupyter
+ipykernel
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Hyperparameter optimization and statistics
+optuna
+scipy
